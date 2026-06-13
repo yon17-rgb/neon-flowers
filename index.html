@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Neon Flower</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="galaxy"></canvas>
+  <canvas id="rain"></canvas>
+
+  <div id="stars"></div>
+  <div id="hearts"></div>
+
+  <main class="overlay">
+    <section class="hero">
+      <p class="small-title">Neon Flower Letter</p>
+      <h1 class="typing" id="typing"></h1>
+
+      <button id="openBtn" class="main-btn">Buka Surat 💌</button>
+
+      <div id="letter" class="letter hidden">
+        <div class="paper">
+          <div class="paper-glow"></div>
+
+          <h2>Untuk Kamu 🌹</h2>
+          <p id="letterText">
+            Semoga senyummu selalu ada. Ini cuma website kecil, tapi niatnya lumayan.
+          </p>
+
+          <div class="flower3d" aria-label="Bunga neon 3D">
+            <div class="bloom">
+              <span class="petal p1"></span>
+              <span class="petal p2"></span>
+              <span class="petal p3"></span>
+              <span class="petal p4"></span>
+              <span class="petal p5"></span>
+              <span class="petal p6"></span>
+              <span class="petal p7"></span>
+              <span class="petal p8"></span>
+              <span class="petal p9"></span>
+              <span class="petal p10"></span>
+              <div class="center"></div>
+            </div>
+
+            <div class="stem"></div>
+            <div class="leaf l1"></div>
+            <div class="leaf l2"></div>
+            <div class="pot"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <button id="musicBtn" class="music-btn" title="Nyalakan / matikan musik">🔇</button>
+  </main>
+
+  <audio id="bgm" loop preload="auto">
+    <source src="assets/music.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    window.APP_CONFIG = {
+      typingText: "Halo... ada sesuatu buat kamu ✨",
+      letterText: "Semoga senyummu selalu ada. Ini cuma website kecil, tapi niatnya lumayan. Makasih sudah hadir dan bikin hari-hari jadi lebih berwarna. 💖",
+      starCount: 230,
+      rainCount: 190,
+      heartCount: 32,
+      flowerColor: "#ff4df0"
+    };
+  </script>
+  <script src="script.js"></script>
+</body>
+</html>
